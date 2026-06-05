@@ -40,3 +40,6 @@ npm create vite@latest .
     <Link to="/"></Link>
     ```
 - `useNavigate()`
+
+3406 서규원
+1-5	배경음악	★★★	useEffect, <audio>, 재생/정지 상태
